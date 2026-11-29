@@ -150,3 +150,7 @@ Windows 完整檢查：`pwsh -File tools/dev_check.ps1`。
 ## 授權
 
 [MIT](LICENSE)
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
