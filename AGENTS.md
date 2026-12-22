@@ -31,7 +31,7 @@ Windows：`pwsh -File tools/dev_check.ps1`。驗證通過才提交（用 `&&` �
 
 ## 交付
 
-直接提交並推到 `main`，不開分支、不開 PR。
+依 SSOT `GLOBAL_RULES.md` 第 20 條：worktree 在 `D:\AgentData\worktrees\claude-code-projects-workflow\<任務名>`、小步 commit、測試綠才 `merge --ff-only` 回 `main` 再推，不開 PR。
 
 ## 路線圖
 
