@@ -4,3 +4,7 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 out/
+
+# Reports written by the maintenance tools; rerun the tool to get a fresh one.
+/upstream-review-report.md
+/dependency-freshness-report.md
